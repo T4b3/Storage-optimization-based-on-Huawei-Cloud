@@ -1,0 +1,75 @@
+# 编译产生的可执行文件
+*.exe
+*.out
+*.app
+
+# 编译中间文件
+*.o
+*.obj
+*.d
+
+# IDE 生成的文件
+.vscode/
+.vs/
+*.vcxproj*
+*.sln
+*.suo
+
+# 构建目录
+build/
+dist/
+bin/
+
+# 临时文件和缓存
+*.tmp
+*.temp
+*.cache
+.DS_Store
+Thumbs.db
+
+# 压缩文件
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Python 相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 特定于项目的文件
+result.txt
+code_craft.exe
+YunyueJi.rar
+YunyueJi.zip
+
+# 软挑绘图目录下的构建文件
+软挑绘图/build/
+软挑绘图/dist/
+软挑绘图/*.spec
+
+# CMake 生成的文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt

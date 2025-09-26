@@ -1,0 +1,14 @@
+g++ D:\T4b3_Works\CWork\VSCode\25ruantiao\mywork\25ruantiao.cpp -o D:\T4b3_Works\CWork\VSCode\25ruantiao\mywork\25ruantiao.exe
+
+python D:\T4b3_Works\CWork\VSCode\25ruantiao\run.py D:\T4b3_Works\CWork\VSCode\25ruantiao\interactor\windows\interactor.exe D:\T4b3_Works\CWork\VSCode\25ruantiao\data\sample.in D:\T4b3_Works\CWork\VSCode\25ruantiao\mywork\25ruantiao.exe
+
+
+Cmake:
+mkdir build
+cd build
+cmake ..  -G "MinGW Makefiles"
+cmake --build . --config release
+
+python A:\T4b3_Works\CWorks\25ruantiao\YunyueJi\run.py A:\T4b3_Works\CWorks\25ruantiao\YunyueJi\interactor\windows\interactor.exe A:\T4b3_Works\CWorks\25ruantiao\data\sample_practice_semifinals.in A:\T4b3_Works\CWorks\25ruantiao\YunyueJi\code_craft.exe
+
+python .\run.py .\interactor\windows\interactor.exe ..\data\sample_practice_semifinals.in .\code_craft.exe -r 10000 20000
